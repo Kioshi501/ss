@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="perple">#3914AF</color>
+    <color name="darkperpl">#3B0270</color>
+    <color name="whiteperpl">#6A48D7</color>
+    <color name = "pink">#4E56C0</color>
+    <color name="pinkwhite">#CDC1FF</color>
+    <color name="pinkwhite1">#B2A5FF</color>
+</resources>
