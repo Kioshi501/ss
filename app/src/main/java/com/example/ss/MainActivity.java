@@ -36,11 +36,11 @@ public class MainActivity extends AppCompatActivity {
         List<String> names1 = Arrays.asList("Медуза", "Цветы", "Атмосфера", "Пляж", "Горы");
         List<String> names11 = Arrays.asList("152", "78", "297", "93", "121");
         List<Integer> images1 = Arrays.asList(
-                R.drawable.rounded_in_photoretrica111,
-                R.drawable.vodopad2,
-                R.drawable.rounded_in_photoretrica111,
-                R.drawable.vodopad2,
-                R.drawable.rounded_in_photoretrica111
+                R.drawable.meduza,
+                R.drawable.cveti,
+                R.drawable.atmosfere,
+                R.drawable.peizaj,
+                R.drawable.solnce
         );
 
         List<Integer> images2 = Arrays.asList(
@@ -64,17 +64,17 @@ public class MainActivity extends AppCompatActivity {
 //getItemCount1
 
 
-        List<String> names = Arrays.asList("Никнейм", "Никнейм", "Никнейм", "Никнейм", "Никнейм", "Никнейм", "Никнейм", "Никнейм", "Никнейм");
+        List<String> names = Arrays.asList("Атмосфера", "Красивое дерево", "Горы", "Круг", "Медуза", "Пейзаж", "Солнце", "Пейзаж", "Горы");
         List<Integer> images = Arrays.asList(
-                R.drawable.untitled1212,
-                R.drawable.untitled_1,
-                R.drawable.untitled_2,
-                R.drawable.untitled_3,
-                R.drawable.untitled_4,
-                R.drawable.untitled1212,
-                R.drawable.untitled_1,
-                R.drawable.untitled_2,
-                R.drawable.untitled_3,
+                R.drawable.atmocfere1,
+                R.drawable.devka1,
+                R.drawable.gori1,
+                R.drawable.krug1,
+                R.drawable.meduza1,
+                R.drawable.peizaj1,
+                R.drawable.solnce1,
+                R.drawable.peizaj1,
+                R.drawable.gori1,
                 R.drawable.untitled_4,
                 R.drawable.untitled1212,
                 R.drawable.untitled_1

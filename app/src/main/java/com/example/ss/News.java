@@ -32,15 +32,10 @@ public class News extends AppCompatActivity {
         });
 
         List<Integer> images = Arrays.asList(
-                R.drawable.rectangle_19
+                R.drawable.meduza
 
         );
-        List<String> names = Arrays.asList("Подробный текст поста\n" +
-                "Подробный текст поста\n" +
-                "Подробный текст поста\n" +
-                "Подробный текст поста\n" +
-                "Подробный текст поста\n" +
-                "Подробный текст поста");
+        List<String> names = Arrays.asList("Медуза");
 
         // Настраиваем RecyclerView
         RecyclerView recyclerView = findViewById(R.id.recyclerView2);

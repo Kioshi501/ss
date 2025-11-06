@@ -18,7 +18,7 @@ public class Story extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_story);
 
-    ImageView imageView2 = findViewById(R.id.imageView81);
+    ImageView imageView2 = findViewById(R.id.imageView15);
 
         imageView2.setOnClickListener(new View.OnClickListener() {
             @Override

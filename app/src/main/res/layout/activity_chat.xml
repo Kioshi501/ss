@@ -22,24 +22,24 @@
 
         <ImageView
             android:id="@+id/imageView5"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_width="46dp"
             android:layout_weight="1"
-            app:srcCompat="@drawable/_932347_home_house_building_estate_icon_1" />
+            android:layout_height="42dp"
+            app:srcCompat="@drawable/domik" />
 
         <ImageView
             android:id="@+id/imageView7"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_width="46dp"
+            android:layout_height="42dp"
             android:layout_weight="1"
-            app:srcCompat="@drawable/_932345_feedback_message_talk_bubbles_communication_icon_1" />
+            app:srcCompat="@drawable/chat" />
 
         <ImageView
             android:id="@+id/imageView6"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_width="46dp"
+            android:layout_height="42dp"
             android:layout_weight="1"
-            app:srcCompat="@drawable/_932353_group_people_team_hr_humans_icon_1" />
+            app:srcCompat="@drawable/profil" />
     </LinearLayout>
 
     <ImageView
